@@ -1,5 +1,7 @@
 # The sharp diameter threshold for unimodality of free Brownian motion
 
+The paper: [free_unimodality_sharp.pdf](paper/free_unimodality_sharp.pdf)
+
 Companion material for the paper of the same title (Y. Shmalo, September 2026), which answers Problem 3.3 of
 Hasebe and Ueda, *Large time unimodality for classical and free Brownian motions with initial distributions*,
 ALEA 15 (2018): for a compactly supported probability measure $\mu$ with support diameter $D$, the law
