@@ -1,7 +1,5 @@
 # The sharp diameter threshold for unimodality of free Brownian motion
 
-Zenodo: [10.13140/rg.2.2.29198.32327](https://doi.org/10.13140/rg.2.2.29198.32327)
-
 Zenodo: [doi:10.5281/zenodo.23329733](https://doi.org/10.5281/zenodo.23329733) (all versions).
 
 The paper: [free_unimodality_sharp.pdf](paper/free_unimodality_sharp.pdf)
